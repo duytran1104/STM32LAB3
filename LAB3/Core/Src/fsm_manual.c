@@ -39,7 +39,7 @@ void fsm_manual_run(){
 			}
 			if (isButtonPressed(1) == 1){
 				tempDuration++;
-				tempDuration %= 11;
+				tempDuration %= 100;
 
 			}
 			if (isButtonPressed(2) == 1){
@@ -59,7 +59,7 @@ void fsm_manual_run(){
 			}
 			if (isButtonPressed(1) == 1){
 				tempDuration++;
-				tempDuration %= 11;
+				tempDuration %= 100;
 			}
 			if (isButtonPressed(2) == 1){
 				YELLOW_DURATION = tempDuration;
@@ -79,7 +79,7 @@ void fsm_manual_run(){
 			}
 			if (isButtonPressed(1) == 1){
 				tempDuration++;
-				tempDuration %= 11;
+				tempDuration %= 100;
 			}
 			if (isButtonPressed(2) == 1){
 				GREEN_DURATION = tempDuration;
